@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 52" fill="none" role="img" aria-label="acelera rh">
+  <text x="2" y="36" fill="#FFFFFF" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">acelera</text>
+  <g transform="translate(128 6)">
+    <path fill="#c4263a" d="M0 2h14l10 18H10L0 2z"/>
+    <path fill="#8ca2ad" d="M0 32h10l10 18H0L0 32z"/>
+    <rect fill="#FFFFFF" x="26" y="20" width="10" height="10" transform="rotate(45 31 25)"/>
+  </g>
+  <text x="172" y="36" fill="#FFFFFF" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="30" font-weight="600">rh</text>
+</svg>
